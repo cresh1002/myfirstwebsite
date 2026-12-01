@@ -386,6 +386,17 @@ h3 {
 }
 
 
+#greeting {
+  padding: 3rem;
+  border: 2px solid #9d7f7f;
+}
+
+#greeting.has-name {
+  background: #d9f4e8;
+  border-color: #3db579;
+}
+
+
 
 
 
