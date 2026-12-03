@@ -78,25 +78,40 @@
         <footer>
             <p>Thanks for visiting my website!</p>
         <form> 
-            <label for="name">Name:</label>
-            <input type="text" id="name" required>
+           <label for="name">Name <span aria-hidden="true">*</span></label>
+            <input type="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+            <p class="error" id="name-error"></p>
 
             <br><br> 
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" required>
+          
+            <label for="email">Email: <span aria-hidden="true">*</span></label>
+            <input type="email" name="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="error" id="email-error"></p>
 
             <br><br>
 
-            <label for="subject">Subject:</label>
-            <input type="text" id="subject" required>
+               <label for="subject">Subject: <span aria-hidden="true">*</span></label>
+            <input type="text" name="subject" type="text" required aria-describedby="subject-error">
+            <p class="error" id="subject-error"></p>
 
             <br><br>
 
-            <label for="message">Message:</label>
-            <textarea id="message" required minlength="10"></textarea>
+            <label for="message">Message: <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" required minlength="10" aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error"></p>
+
+             <button class="button button-primary" type="submit">Check Message <span aria-hidden="true">*</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
 
             <br><br>
+
+            <h2>favorite movies</h2>
+            <input type="text" id="movieInput" placeholder="Enter a movie">
+            <button id="addBtn">Add Movie</button>
+            <ul id="movieList"></ul>
+            
 
     
         </form>
